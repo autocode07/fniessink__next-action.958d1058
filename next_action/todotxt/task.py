@@ -38,6 +38,7 @@ class Task(object):
         """ Return whether the task is completed or not. """
         return self.text.startswith("x ")
 
-    def __prefixed_items(self, prefix: str) -> Set[str]:
-        """ Return the prefixed items in the task. """
-        return {match.group(1) for match in re.finditer(" {0}([^ ]+)".format(prefix), self.text)}
+    def __prefixed_items(self, prefix: str):
+        """Return the prefixed items in the task."""
+        """TODO: Implement this function"""
+        pass
